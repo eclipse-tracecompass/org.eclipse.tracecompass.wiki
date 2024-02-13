@@ -1,3 +1,6 @@
+This page is outdated and currently not maintained.  
+----------------------------------------------------------
+
 This page is meant to track all the higher-level planned features and feature requests. As features get implemented, we could move them to "Targeted for version x.y" and "Delivered in version x.y" sections. It would always track the "current" roadmap, but over time would also become a history of which feature was delivered in which version.
 
 == Planned for 7.3 ==
