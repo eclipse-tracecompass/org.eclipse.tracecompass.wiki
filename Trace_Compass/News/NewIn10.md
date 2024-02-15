@@ -8,7 +8,7 @@ other open views will align to the new window size and position. The
 automatic alignment is optional and can be switched off using a toolbar
 button.
 
-![Image:TimeAlignment_sash_scaled.png](images/TimeAlignment_sash_scaled.png)
+![Image:TimeAlignment_sash_scaled.png](TimeAlignment_sash_scaled.png)
 
 Refer to the user guide
 [1](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html)
