@@ -55,5 +55,5 @@ V2.
 
 ## Looking forward
 
-- [Feature Roadmap](Trace_Compass/Feature_Roadmap.md)
+- [Feature Roadmap](Feature_Roadmap)
 - [Design Documents](Trace_Compass/Design_Documents.md)
