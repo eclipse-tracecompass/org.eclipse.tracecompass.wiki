@@ -4,10 +4,10 @@ This page aggregates all the wiki pages related to the [Trace Compass](https://g
 
 ## General information about the project
 
-- [Release Preparation](Trace_Compass/Release_Preparation.md)
-- [Project Meetings](Trace_Compass/Project_Meetings.md)
-- [New and Noteworthy](Trace_Compass/New_In_Trace_Compass.md)
-- [Test Reports](Trace_Compass/Test_Reports.md)
+- [Release Preparation](Release_Preparation)
+- [Project Meetings](Project_Meetings)
+- [New and Noteworthy](New_In_Trace_Compass)
+- [Test Reports](Test_Reports)
 
 ## Contributing to Trace Compass
 
@@ -15,7 +15,7 @@ This page aggregates all the wiki pages related to the [Trace Compass](https://g
 - [How to contribute patches](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/blob/master/CONTRIBUTING.md)
 - [Trace Compass API Policy](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/blob/master/API_POLICY.md)
 - [Contribute through the Trace Compass Incubator](https://github.com/eclipse-tracecompass-incubator/org.eclipse.tracecompass.incubator/blob/master/CONTRIBUTING.md)
-- [Align Incubator to Trace Compass Releases](Trace_Compass/Incubator/Align_to_tc_releases.md)
+- [Align Incubator to Trace Compass Releases](Align_to_tc_releases)
 
 ## User Guides
 
@@ -56,4 +56,4 @@ V2.
 ## Looking forward
 
 - [Feature Roadmap](Feature_Roadmap)
-- [Design Documents](Trace_Compass/Design_Documents.md)
+- [Design Documents](Design_Documents)
