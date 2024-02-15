@@ -8,6 +8,7 @@ This page aggregates all the wiki pages related to the [Trace Compass](https://g
 - [Project Meetings](Project_Meetings)
 - [New and Noteworthy](New_In_Trace_Compass)
 - [Test Reports](Test_Reports)
+- [Coding Style](Coding_style)
 
 ## Contributing to Trace Compass
 
