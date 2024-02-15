@@ -8,7 +8,7 @@ other open views will align to the new window size and position. The
 automatic alignment is optional and can be switched off using a toolbar
 button.
 
-![Image:TimeAlignment_sash_scaled.png](images/TimeAlignment_sash_scaled.png)
+![Image:TimeAlignment_sash_scaled.png](Trace_Compass/News/images/TimeAlignment_sash_scaled.png)
 
 Refer to the user guide
 [1](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html)
@@ -25,7 +25,7 @@ Refer to chapter [Events
 Editor](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Events_Editor)
 of the User Guide for detailed information about the feature.
 
-![Image:TraceEditor-Search.png](images/TraceEditor-Search.png)
+![Image:TraceEditor-Search.png](Trace_Compass/News/images/TraceEditor-Search.png)
 
 ### Color highlighting preferences
 
@@ -38,7 +38,7 @@ Refer to chapter
 [Customization](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Customization)
 of the User Guide for detailed information about the feature.
 
-![Image:ColorHighlightingPreferences.png](images/ColorHighlightingPreferences.png)
+![Image:ColorHighlightingPreferences.png](Trace_Compass/News/images/ColorHighlightingPreferences.png)
 
 ### Font preferences
 
@@ -51,7 +51,7 @@ Refer to chapter
 [Customization](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Customization)
 of the User Guide for detailed information about the feature.
 
-![Image:FontPreferencesAction.png](images/FontPreferencesAction.png)
+![Image:FontPreferencesAction.png](Trace_Compass/News/images/FontPreferencesAction.png)
 
 ### Persistent column order in Events Table for user preferred column order
 
@@ -115,9 +115,9 @@ Refer to chapter [Remote
 Fetching](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Remote_Fetching)
 of the User Guide for detailed information about the feature.
 
-![Image:RemoteProfilesPreferencesPageFull.png](images/RemoteProfilesPreferencesPageFull.png)
+![Image:RemoteProfilesPreferencesPageFull.png](Trace_Compass/News/images/RemoteProfilesPreferencesPageFull.png)
 
-![Image:RemoteProfileWizardPages.png](images/RemoteProfileWizardPages.png)
+![Image:RemoteProfileWizardPages.png](Trace_Compass/News/images/RemoteProfileWizardPages.png)
 
 ## API Breakage
 
