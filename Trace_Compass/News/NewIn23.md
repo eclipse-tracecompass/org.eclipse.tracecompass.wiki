@@ -18,7 +18,7 @@ A timegraph view of the waiters by futex uaddr. This view is useful to
 see which threads are waiting on a specific futex and understand blocked
 threads.
 
-![uaddr vs waiter example](images/uaddrVsWaiter.png)
+![uaddr vs waiter example](Trace_Compass/News/images/uaddrVsWaiter.png)
 
 ### Scenarios
 
@@ -26,7 +26,7 @@ A timegraph view of the futex wait/lock and wake/unlock scenarios (from
 futex entry to futex exit). This view is useful to suss up the general
 level of contention in a given trace. It highlights futex lifespans.
 
-![scenario example](images/FutexScenario.png)
+![scenario example](Trace_Compass/News/images/FutexScenario.png)
 
 For more information about the **Futex Contention Latency Analysis** see
 the chapter [Futex Contention Latency
@@ -41,13 +41,13 @@ for a given trace type and the perspective is not currently open, then a
 dialog window opens to confirm switching the perspective during opening
 of a trace.
 
-![Image:PerspectiveSwitcherDialog.png](images/PerspectiveSwitcherDialog.png)
+![Image:PerspectiveSwitcherDialog.png](Trace_Compass/News/images/PerspectiveSwitcherDialog.png)
 
 The user's choice is persisted as part of the tracing preferences and
 can be changed using **Window -\> Preferences... -\> Tracing -\>
 Perspectives** preference page.
 
-![Image:PerspectiveSwitcherPreference.png](images/PerspectiveSwitcherPreference.png)
+![Image:PerspectiveSwitcherPreference.png](Trace_Compass/News/images/PerspectiveSwitcherPreference.png)
 
 This has been implemented for the trace types **LTTng Kernel**,
 **Network pcap** and **GDB Trace** trace types that are delivered by

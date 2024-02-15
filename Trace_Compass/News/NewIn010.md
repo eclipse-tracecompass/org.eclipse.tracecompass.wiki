@@ -66,5 +66,4 @@ Kernel, yet, and hence it is still experimental.
     merged.
 - The notion of event aspects have been added to the Framework.
     Filtering and highlighting have been adapted for that. For more
-    information about it see the [Developer
-    Guide](../../Home#User_Guides)
+    information about it see the [Developer Guide](Home#User_Guides)

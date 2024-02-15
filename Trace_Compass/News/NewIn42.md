@@ -14,7 +14,7 @@ dark theme. Colors of lines in XY chart views, state colors in Time
 Graph views or cursors colors are not updated for that. More updates are
 needed to fully be able to style Trace Compass for the dark theme.
 
-![TC-DarkTheme.png](images/TC-DarkTheme.png)
+![TC-DarkTheme.png](Trace_Compass/News/images/TC-DarkTheme.png)
 
 ## Detection of potential memory leaks
 
@@ -23,16 +23,16 @@ memory that was not deallocated during the trace time. These are not
 necessary leaks, for real leaks, tools like Valgrind are preferable, but
 used in conjonctions with other views like the "Flame Chart", it can
 help find where in the code this memory was allocated.
-![memoryleak.png](images/Memoryleak.png)
+![memoryleak.png](Trace_Compass/News/images/Memoryleak.png)
 
-![memoryleak2.png](images/Memoryleak2.png)
+![memoryleak2.png](Trace_Compass/News/images/Memoryleak2.png)
 
 ## Change default zoom per trace type
 
 Allow the user to change the default zoom level of a given trace type,
 this can be accessed via the Tracing-\>Trace Types menu in Preferences.
 
-![change-default-zoom.gif](images/change-default-zoom.gif)
+![change-default-zoom.gif](Trace_Compass/News/images/change-default-zoom.gif)
 
 ## Provisional APIs to support traces in JSON format
 

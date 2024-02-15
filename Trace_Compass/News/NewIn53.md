@@ -8,7 +8,7 @@
 
 - Added a PID column to the control flow view
 
-![<File:pid-column-cfv.png>](images/pid-column-cfv.png)
+![<File:pid-column-cfv.png>](Trace_Compass/News/images/pid-column-cfv.png)
 
 - Control Flow view filters also by tid and pid
 - Allow callsite analysis to be extended
@@ -42,7 +42,7 @@ Speeds up local builds
 The Y axis range can be locked by selecting **Lock Y Axis...** in any XY
 chart view's view menu.
 
-![<File:lock.png>](images/lock.png)
+![<File:lock.png>](Trace_Compass/News/images/lock.png)
 
 ## Fixed
 

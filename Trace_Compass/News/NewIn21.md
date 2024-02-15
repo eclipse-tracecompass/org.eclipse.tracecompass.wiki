@@ -6,7 +6,7 @@ A new perspective with a set of predefined views is available showing
 CPU Usage, Disk I/O Activity and Kernel Memory Usage populated with from
 LTTng Kernel traces.
 
-![Image:OSOverviewPerspective.png](images/OSOverviewPerspective.png)
+![Image:OSOverviewPerspective.png](Trace_Compass/News/images/OSOverviewPerspective.png)
 
 ## Call graph analysis
 
@@ -29,14 +29,14 @@ path that is used the most. The y-axis shows the call stack depth
 ordered from root at the top to leaf at the bottom. Multiple threads are
 grouped together in its own **Flame Graph**.
 
-![Image:FlameGraph.png](images/FlameGraph.png)
+![Image:FlameGraph.png](Trace_Compass/News/images/FlameGraph.png)
 
 ### Function duration density view
 
 The **Function Duration Density** view shows the distribution of
 function call durations for the current active window range.
 
-![Image:FunctionDensity.png](images/FunctionDensity.png)
+![Image:FunctionDensity.png](Trace_Compass/News/images/FunctionDensity.png)
 
 ## LTTng Control view enhancements
 
@@ -45,7 +45,7 @@ function call durations for the current active window range.
 It is now possible to enable all LTTng kernel tracepoints and syscall at
 the same time.
 
-![Image:EnableAllTracepointsAndSyscalls.png](images/EnableAllTracepointsAndSyscalls.png)
+![Image:EnableAllTracepointsAndSyscalls.png](Trace_Compass/News/images/EnableAllTracepointsAndSyscalls.png)
 
 ### Enabling LTTng Kernel events by name
 
@@ -53,7 +53,7 @@ It is now possible to enable LTTng Kernel events by specifying one or
 more names. This is useful when tracing Kernel modules that are loaded
 manually.
 
-![Image:LTTng2EnableKernelEventsByName.png](images/LTTng2EnableKernelEventsByName.png)
+![Image:LTTng2EnableKernelEventsByName.png](Trace_Compass/News/images/LTTng2EnableKernelEventsByName.png)
 
 ### Enabling specific LTTng Kernel syscall events
 
@@ -61,7 +61,7 @@ It is now possible to specify which LTTng Kernel syscall(s) to enable
 when enabling syscall events. Previously, only enabling all syscalls was
 supported.
 
-![Image:LTTng2EnableSelectedSyscalls.png](images/LTTng2EnableSelectedSyscalls.png)
+![Image:LTTng2EnableSelectedSyscalls.png](Trace_Compass/News/images/LTTng2EnableSelectedSyscalls.png)
 
 ### Support for tracing Java and Python applications
 
@@ -70,7 +70,7 @@ applications. For java, the loggers can be either JUL
 (java.util.logging) or LOG4J (org.apache.log4). User can enable specific
 loggers with or without specifying the loglevels to apply.
 
-![Image:LTTng2JulLog4jPythonDomainSupport.png](images/LTTng2JulLog4jPythonDomainSupport.png)
+![Image:LTTng2JulLog4jPythonDomainSupport.png](Trace_Compass/News/images/LTTng2JulLog4jPythonDomainSupport.png)
 
 ## Control Flow view enhancements
 
@@ -81,14 +81,14 @@ Flow view to follow events for the selected thread. With this is
 possible to go to the next or previous event from the current time for
 the selected thread.
 
-![Image:LTTngCFVNextPrevEventPerTID.png](images/LTTngCFVNextPrevEventPerTID.png)
+![Image:LTTngCFVNextPrevEventPerTID.png](Trace_Compass/News/images/LTTngCFVNextPrevEventPerTID.png)
 
 ### Optimizing threads grouping
 
 Support for automatic threads grouping by activity using a graph
 placement algorithm has been added to the LTTng Control Flow view.
 
-![Image:OptimizeThreadGroupingInCFV.png](images/OptimizeThreadGroupingInCFV.png)
+![Image:OptimizeThreadGroupingInCFV.png](Trace_Compass/News/images/OptimizeThreadGroupingInCFV.png)
 
 ## Custom Text/XML parser enhancements
 
@@ -97,12 +97,12 @@ placement algorithm has been added to the LTTng Control Flow view.
 It is now possible to assign an event type in custom text and XML parser
 wizard.
 
-![Image:CustomTextParserInputWithEventType.png](images/CustomTextParserInputWithEventType.png)
+![Image:CustomTextParserInputWithEventType.png](Trace_Compass/News/images/CustomTextParserInputWithEventType.png)
 
 The event type will be displayed in Event type column. Data-driven
 analysis can take advantage of the event type definition.
 
-![Image:CustomTextParserOutputWithEventType.png](images/CustomTextParserOutputWithEventType.png)
+![Image:CustomTextParserOutputWithEventType.png](Trace_Compass/News/images/CustomTextParserOutputWithEventType.png)
 
 ## Latency analysis enhancements
 
@@ -113,7 +113,7 @@ type in the Totals column. This is applicable to the Latency statistics
 view created by the data-driven pattern analysis or in Java like the
 System Call analysis.
 
-![Image:LatencyStatisticsViewWIthTotals.png](images/LatencyStatisticsViewWIthTotals.png)
+![Image:LatencyStatisticsViewWIthTotals.png](Trace_Compass/News/images/LatencyStatisticsViewWIthTotals.png)
 
 ## Other enhancements
 
@@ -122,10 +122,10 @@ System Call analysis.
 It is now possible to edit data-driven analyses directly within Trace
 Compass using the "Edit..." of the XML analysis manager.
 
-![Image:ManageXMLAnalysisWithEdit.png](images/ManageXMLAnalysisWithEdit.png)
+![Image:ManageXMLAnalysisWithEdit.png](Trace_Compass/News/images/ManageXMLAnalysisWithEdit.png)
 
 This will open a XML editor provided by the Eclipse WST project.
-![Image:TraceCompassXMLEditor.png](images/TraceCompassXMLEditor.png)
+![Image:TraceCompassXMLEditor.png](Trace_Compass/News/images/TraceCompassXMLEditor.png)
 
 ### Multiple instances of XML views of same type
 
@@ -142,7 +142,7 @@ pattern detection have been augmented in this release.
 The progressing of the trace indexing of CTF traces will be shown in the
 Progress view as well as the status bar of Trace Compass.
 
-![Image:IndexingProgrossForCTF.png](images/IndexingProgrossForCTF.png)
+![Image:IndexingProgrossForCTF.png](Trace_Compass/News/images/IndexingProgrossForCTF.png)
 
 ### Support for LTTng-Analyses 0.5+
 

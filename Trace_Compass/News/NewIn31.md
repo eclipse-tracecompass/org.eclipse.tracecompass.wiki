@@ -6,7 +6,7 @@ It is now possible to activate time range filtering when selecting
 traces for an experiment. By using this option, only traces that are in
 or overlap the range will be added to the experiment.
 
-![Image:SelectTracesDialog.png](images/SelectTracesDialog.png
+![Image:SelectTracesDialog.png](Trace_Compass/News/images/SelectTracesDialog.png
 "Image:SelectTracesDialog.png")
 
 ## Time-based trace import
@@ -16,14 +16,14 @@ mechanism. When selected, this option gives the possibility to enter a
 time range in order to only import traces that are in or overlap the
 given range.
 
-![Image:ProjectImportTraceDialog.png](images/ProjectImportTraceDialog.png)
+![Image:ProjectImportTraceDialog.png](Trace_Compass/News/images/ProjectImportTraceDialog.png)
 
 ## Multiple symbol mapper support
 
 Multiple symbol provider can now be used to show missing data in a given
 trace. They UI is also streamlined.
 
-![Image:BasicSymbolProviderPreferencePage_new.png](images/BasicSymbolProviderPreferencePage_new.png)
+![Image:BasicSymbolProviderPreferencePage_new.png](Trace_Compass/News/images/BasicSymbolProviderPreferencePage_new.png)
 
 ## Linux Performance Counter Columns
 
@@ -32,7 +32,7 @@ aspects. These aspects are not displayed by default. To access them,
 right click on the events table header and select them. Columns
 containing the counters will them be visible in the events table.
 
-![Image:PerfCounterEventsTable.png](images/PerfCounterEventsTable.png)
+![Image:PerfCounterEventsTable.png](Trace_Compass/News/images/PerfCounterEventsTable.png)
 
 ## Linux Performance Counter Visualization
 
@@ -41,7 +41,7 @@ LTTng traces that have Perf counters added to the event context. The new
 **Counters** view provides a checkbox tree to select which counters to
 display in the chart beside.
 
-![Image:CountersView.png](images/CountersView.png)
+![Image:CountersView.png](Trace_Compass/News/images/CountersView.png)
 
 ## Persist Expanded/Collapsed State Of Timegraph Entries
 

@@ -13,7 +13,7 @@ The Export Trace Package and Import Trace Package commands can now
 handle experiments. An experiment's traces, bookmarks and supplementary
 files can be saved and shared in a trace package archive.
 
-![<File:ExportTracePackageExperiment.png>](images/ExportTracePackageExperiment.png)
+![<File:ExportTracePackageExperiment.png>](Trace_Compass/News/images/ExportTracePackageExperiment.png)
 
 ## Support for PCAP Next Generation (pcapng) Capture File Format
 
@@ -25,14 +25,14 @@ The Pcap Analysis feature now supports the
 Show read instead of sys_read. This corresponds better with the man
 pages and actual function names.
 
-![<File:system-call-names.png>](images/system-call-names.png)
+![<File:system-call-names.png>](Trace_Compass/News/images/system-call-names.png)
 
 ## LAMI: export
 
 Export tables to TSV and charts to PNG.
 
-![<File:export-tsv-lami.gif>](images/export-tsv-lami.gif)
-![<File:export-png-lami.gif>](images/export-png-lami.gif)
+![<File:export-tsv-lami.gif>](Trace_Compass/News/images/export-tsv-lami.gif)
+![<File:export-png-lami.gif>](Trace_Compass/News/images/export-png-lami.gif)
 
 ## Data Driven Analyses
 

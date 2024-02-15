@@ -18,7 +18,7 @@ The
 
 now all have a checkbox tree viewer to select which series to display.
 
-![<File:KernelMemoryUsageView.png>](images/KernelMemoryUsageView.png)
+![<File:KernelMemoryUsageView.png>](Trace_Compass/News/images/KernelMemoryUsageView.png)
 
 ### Add a Legend column to xy charts tree
 
@@ -63,7 +63,7 @@ Tracing project, right-mouse click on the project in the Project
 Explorer and select menu item **Configure \> Configure or convert to
 Tracing Project**.
 
-![<File:CProjectWithTracingNature.png>](images/CProjectWithTracingNature.png)
+![<File:CProjectWithTracingNature.png>](Trace_Compass/News/images/CProjectWithTracingNature.png)
 
 ## Virtual Machine Analysis is deprecated
 
@@ -79,7 +79,7 @@ update site can be found
 Users can select the colour and width of the events in the time graph
 (Gantt) charts.
 
-![Image:Critical_path_legend.png](images/Critical_path_legend.png)
+![Image:Critical_path_legend.png](Trace_Compass/News/images/Critical_path_legend.png)
 
 ## Add Preference to confirm before deleting supplementary files
 
@@ -97,7 +97,7 @@ Make it easier to extend. Examples are support for :
 
 Make it faster and easier to rename traces.
 
-![<File:rename.png>](images/rename.png)
+![<File:rename.png>](Trace_Compass/News/images/rename.png)
 
 ## Add icons to views and analyses
 
@@ -108,9 +108,9 @@ additional trace types, extra analyses for specific use cases or
 experimental features under development. Those features are now 2 clicks
 away, using the "Tools" -\> "Add-ons..." menu.
 
-![Image:IncubatorMenu.png](images/IncubatorMenu.png)
+![Image:IncubatorMenu.png](Trace_Compass/News/images/IncubatorMenu.png)
 
-![Image:IncubatorDiscoveryUi.png](images/IncubatorDiscoveryUi.png)
+![Image:IncubatorDiscoveryUi.png](Trace_Compass/News/images/IncubatorDiscoveryUi.png)
 
 ## Support script state value type for XML Analysis
 

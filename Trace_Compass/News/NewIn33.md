@@ -17,14 +17,14 @@ values are assigned a color.
 The tool tips show the value, type, quark, full path, start, end and
 duration of an interval.
 
-![<File:StateSystemExplorer.png>](images/StateSystemExplorer.png)
+![<File:StateSystemExplorer.png>](Trace_Compass/News/images/StateSystemExplorer.png)
 
 ## Export views to image
 
 Export views allows sharing findings with people outside of Trace
 Compass.
 
-![<File:ExampleCfvExport.jpg>](images/ExampleCfvExport.jpg)
+![<File:ExampleCfvExport.jpg>](Trace_Compass/News/images/ExampleCfvExport.jpg)
 
 ## Dynamic Filtering in the Control Flow View
 
@@ -36,7 +36,7 @@ Filters** \> **Configure...**
 
 The filter also works for experiments.
 
-![<File:DynamicCFVfilter.png>](images/DynamicCFVfilter.png)
+![<File:DynamicCFVfilter.png>](Trace_Compass/News/images/DynamicCFVfilter.png)
 
 ## Event Matching Analysis
 
@@ -99,8 +99,8 @@ Time Graph views.
 
 Kernel and UST traces now have different icons in the project explorer:
 
-- Kernel: ![<File:Kernel_icon.png>](images/Kernel_icon.png)
-- UST: ![<File:Ust_icon.png>](images/Ust_icon.png)
+- Kernel: ![<File:Kernel_icon.png>](Trace_Compass/News/images/Kernel_icon.png)
+- UST: ![<File:Ust_icon.png>](Trace_Compass/News/images/Ust_icon.png)
 
 ## Bugs fixed in the 3.3.0 release
 

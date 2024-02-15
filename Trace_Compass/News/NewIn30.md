@@ -13,7 +13,7 @@ To configure a marker set, from the view menu select **Marker Set** \>
 **Edit...**, and edit and save the XML file. To enable a marker set,
 select it from the same menu.
 
-![Image:ConfigurableMarkerSets.png](images/ConfigurableMarkerSets.png)
+![Image:ConfigurableMarkerSets.png](Trace_Compass/News/images/ConfigurableMarkerSets.png)
 
 ## Display Trace Range in Project Explorer
 
@@ -31,8 +31,8 @@ time **start** is known, **\[start - ...\]** will be shown. Finally,
 when the end time **end** is also known, **\[start - end\]** will be
 shown.
 
-![Image:ProjectExplorerDisplayRangePreferences.png](images/ProjectExplorerDisplayRangePreferences.png)
-![Image:ProjectExplorerDisplayRange.png](images/ProjectExplorerDisplayRange.png)
+![Image:ProjectExplorerDisplayRangePreferences.png](Trace_Compass/News/images/ProjectExplorerDisplayRangePreferences.png)
+![Image:ProjectExplorerDisplayRange.png](Trace_Compass/News/images/ProjectExplorerDisplayRange.png)
 
 ## Enable/Disable Trace Types
 
@@ -42,7 +42,7 @@ the **Select Trace Type...** menu and will be used to import traces
 while the disabled trace types will be ignored. To open the **Trace Type
 Preference Page**, select **Preferences \> Tracing \> Trace Types**.
 
-![Image:TraceTypesPreferencePage.png](images/TraceTypesPreferencePage.png)
+![Image:TraceTypesPreferencePage.png](Trace_Compass/News/images/TraceTypesPreferencePage.png)
 
 ## Aggregating threads in the Flame Graph
 
@@ -50,7 +50,7 @@ The flame graph now allows aggregation of individual threads or display
 of a flame graph per thread. To change the layout, click on the
 drop-down menu and select the **Content Presentation**.
 
-![Image:FlameGraphLayout.png](images/FlameGraphLayout.png)
+![Image:FlameGraphLayout.png](Trace_Compass/News/images/FlameGraphLayout.png)
 
 ## Latency analysis for IRQ handlers
 
@@ -61,7 +61,7 @@ views** see chapter [Latency
 Analyses](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Latency-Analyses.html)
 in the user guide.
 
-![Image:IRQAnalysis.png](images/IRQAnalysis.png)
+![Image:IRQAnalysis.png](Trace_Compass/News/images/IRQAnalysis.png)
 
 ## Descriptive Statistics of Function Calls
 
@@ -70,14 +70,14 @@ filling a Call Stack view. This will work well with the flame graph, the
 call stack and the functions density view to give a whole view of the
 application performance execution.
 
-![Image:function_stats.png](images/function_stats.png)
+![Image:function_stats.png](Trace_Compass/News/images/function_stats.png)
 
 ## Control Flow View Thickness
 
 The Control Flow View now supports line thickness to show if a given
 thread is executing or not.
 
-![<File:cfv_thickness.png>](images/cfv_thickness.png)
+![<File:cfv_thickness.png>](Trace_Compass/News/images/cfv_thickness.png)
 
 ## Open Selected Traces As Experiment
 
@@ -89,7 +89,7 @@ opened. After selecting the desired experiment type from the sub-menu,
 all selected traces and traces recursively found in selected trace
 folders will be added to the created experiment.
 
-![Image:OpenAsExperiment.png](images/OpenAsExperiment.png)
+![Image:OpenAsExperiment.png](Trace_Compass/News/images/OpenAsExperiment.png)
 
 ## Show Analyses From Traces Under Experiments
 
@@ -99,7 +99,7 @@ are multiple traces of the same type the "Views" node will aggregate all
 available analysis that are the same to one entry in the tree. Each
 analysis output (view) can now be opened from the experiment context.
 
-![Image:TraceAnalysesUnderExperiment.png](images/TraceAnalysesUnderExperiment.png)
+![Image:TraceAnalysesUnderExperiment.png](Trace_Compass/News/images/TraceAnalysesUnderExperiment.png)
 
 ## Segment Store on Disk
 

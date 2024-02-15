@@ -11,7 +11,7 @@ view. The session configuration will be saved as profile in the user's
 workspace and can be used later on to load this session back on a node
 where LTTng 2.5 or later is installed.
 
-![Image:SaveSessionConfigAction.png](images/SaveSessionConfigAction.png)
+![Image:SaveSessionConfigAction.png](Trace_Compass/News/images/SaveSessionConfigAction.png)
 
 #### Loading of LTTng session profiles
 
@@ -19,7 +19,7 @@ The **LTTng Control** now supports loading one or more previously saved
 LTTng session configuration from the LTTng Control view. Using the Load
 session dialog box is possible to select the session profile to load.
 
-![Image:LoadSessionConfig.png](images/LoadSessionConfig.png)
+![Image:LoadSessionConfig.png](Trace_Compass/News/images/LoadSessionConfig.png)
 
 #### Managing of LTTng session profiles
 
@@ -28,7 +28,7 @@ stored in the user's workspace. It is now possible to share profiles
 using the the import and export features as well as it is possible to
 delete a profile from the workspace.
 
-![Image:ManageSessionConfig.png](images/ManageSessionConfig.png)
+![Image:ManageSessionConfig.png](Trace_Compass/News/images/ManageSessionConfig.png)
 
 ### Support for filtering of kernel events
 
@@ -36,14 +36,14 @@ The LTTng **Control** view implementation now supports filtering of
 kernel events when enabling kernel events which was added for LTTng
 v2.7.0 runtime.
 
-![Image:LTTng2EnableEventWithKernelFilter.png](images/LTTng2EnableEventWithKernelFilter.png)
+![Image:LTTng2EnableEventWithKernelFilter.png](Trace_Compass/News/images/LTTng2EnableEventWithKernelFilter.png)
 
 ## Support for filtering in Resources view
 
 The Resources view now supports filtering of resources such as CPUs,
 IRQs and soft-IRQs.
 
-![Image:FilterInResourcesView.png](images/FilterInResourcesView.png)
+![Image:FilterInResourcesView.png](Trace_Compass/News/images/FilterInResourcesView.png)
 
 ## Persistent filter in Control Flow and Resources view
 
@@ -57,7 +57,7 @@ It is now possible to refresh traces from the **Project Explorer** and
 **Events Table** using a menu option of the *F5* key. The trace index of
 updated traces will resume and the table will show added events.
 
-![Image:TraceRefresh.png](images/TraceRefresh.png)
+![Image:TraceRefresh.png](Trace_Compass/News/images/TraceRefresh.png)
 
 ## Trace indexing improvement
 
@@ -74,7 +74,7 @@ different UTC offset values. See [Bug 484620
 comment 9](https://bugs.eclipse.org/bugs/show_bug.cgi?id=484620#c9) for
 a sample workflow using this property.
 
-![Image:UTC-offset.png](images/UTC-offset.png)
+![Image:UTC-offset.png](Trace_Compass/News/images/UTC-offset.png)
 
 ## Bugs fixed in this release
 

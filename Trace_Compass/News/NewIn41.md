@@ -5,14 +5,14 @@
 - add follow thread filter in resources view
 - Add support to highlight time events
 
-[image:tc-filter.gif](images/tc-filter.gif)
+[image:tc-filter.gif](Trace_Compass/News/images/tc-filter.gif)
 
 ## Time graph improvements
 
 ### Diagonal navigation
 
 Allow navigation on both the X axis and Y axis simultaneously
-[image:diagonal.gif](images/diagonal.gif)
+[image:diagonal.gif](Trace_Compass/News/images/diagonal.gif)
 
 ### Preserve legend choices
 
@@ -26,7 +26,7 @@ Compass.
 - CTRL+D to toggle a bookmark
 - Filtering ('/') is re-assignable
 
-[image:navigation.gif](images/navigation.gif)
+[image:navigation.gif](Trace_Compass/News/images/navigation.gif)
 
 ### Various
 

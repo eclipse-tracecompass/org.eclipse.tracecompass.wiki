@@ -29,7 +29,7 @@ possible to execute them directly from Trace Compass.
 A new **External Analyses** tree item under the trace in the Project
 View will list the available analyses:
 
-![Image:Lttng-analyses-1-project-view.png](images/Lttng-analyses-1-project-view.png)
+![Image:Lttng-analyses-1-project-view.png](Trace_Compass/News/images/Lttng-analyses-1-project-view.png)
 
 ### Running an analysis
 
@@ -39,7 +39,7 @@ time range is selected in any of the time-aware views, the analysis will
 run only on this time range. If there is no time range selection, it
 will run on the whole trace.
 
-![Image:Lttng-analyses-2-config-dialog.png](images/Lttng-analyses-2-config-dialog.png)
+![Image:Lttng-analyses-2-config-dialog.png](Trace_Compass/News/images/Lttng-analyses-2-config-dialog.png)
 
 *The analysis execution dialog. We see in the background the selected
 time range, and the corresponding --begin and --end parameters passed to
@@ -52,7 +52,7 @@ placed under the **Reports** sub-tree item in the Project View. From
 there they can be re-opened or deleted. Each subsequent run of an
 analysis generates a new report.
 
-![Image:Lttng-analyses-3-reports.png](images/Lttng-analyses-3-reports.png
+![Image:Lttng-analyses-3-reports.png](Trace_Compass/News/images/Lttng-analyses-3-reports.png
 "Image:Lttng-analyses-3-reports.png")
 
 One report can contain one or more result tables, representing the
@@ -64,23 +64,23 @@ The result tables can carry a lot of information, it is often more
 meaningful to display this information into charts. The view menu has
 options to create such charts:
 
-![Image:Lttng-analyses-4-create-chart.png](images/Lttng-analyses-4-create-chart.png)
+![Image:Lttng-analyses-4-create-chart.png](Trace_Compass/News/images/Lttng-analyses-4-create-chart.png)
 
 This action will bring up the chart configuration dialog, where the user
 can decide which columns should be used for the X and Y axis of each
 series:
 
-![Image:Lttng-analyses-5-chart-config-dialog.png](images/Lttng-analyses-5-chart-config-dialog.png)
+![Image:Lttng-analyses-5-chart-config-dialog.png](Trace_Compass/News/images/Lttng-analyses-5-chart-config-dialog.png)
 
 This will insert the corresponding chart next to the table in the view.
 The indicated button can be used to hide the result table, to give more
 space to the chart itself.
 
-![Image:Lttng-analyses-6-chart-shown.png](images/Lttng-analyses-6-chart-shown.png)
+![Image:Lttng-analyses-6-chart-shown.png](Trace_Compass/News/images/Lttng-analyses-6-chart-shown.png)
 
 Bar charts can be created the same way:
 
-![Image:Lttng-analyses-7-bar-chart.png](images/Lttng-analyses-7-bar-chart.png)
+![Image:Lttng-analyses-7-bar-chart.png](Trace_Compass/News/images/Lttng-analyses-7-bar-chart.png)
 
 *Chart of the "Scheduling Latency Frequency Distribution" analysis. We
 can see some scheduling latencies on the right took much more time than
@@ -97,18 +97,18 @@ launched the same way.
 Right-clicking on the **External Analysis** tree element brings up the
 option to import a new external analysis:
 
-![Image:External-analyses-1-add.png](images/External-analyses-1-add.png)
+![Image:External-analyses-1-add.png](Trace_Compass/News/images/External-analyses-1-add.png)
 
 Clicking this option will open the script configuration dialog, where
 the user has to give a name and the command-line to the script:
 
-![Image:External-analyses-2-dialog.png](images/External-analyses-2-dialog.png)
+![Image:External-analyses-2-dialog.png](Trace_Compass/News/images/External-analyses-2-dialog.png)
 
 If the script is found, and it correctly implements the LAMI protocol
 (i.e. responds to the *--metadata* command, among other things), it will
 be added and made available in the list of external analyses:
 
-![Image:External-analyses-3-item.png](images/External-analyses-3-item.png)
+![Image:External-analyses-3-item.png](Trace_Compass/News/images/External-analyses-3-item.png)
 
 From there, it can be executed like any other built-in script, and the
 same features (reports, charts, etc.) are available.
@@ -129,7 +129,7 @@ information about this feature refer to the Trace Compass User Guide.
 Grid lines have been added to the time graph views such as the **Control
 Flow** view.
 
-![Image:InitialGridLineSupport.png](images/InitialGridLineSupport.png)
+![Image:InitialGridLineSupport.png](Trace_Compass/News/images/InitialGridLineSupport.png)
 
 ### Persist settings for open traces
 
@@ -145,7 +145,7 @@ using **CTRL+F** keyboard short-cut. For example, with this users have
 the ability to search for a process, TID, PTID, etc. within the
 **Control Flow view** or a CPU, IRQ, etc. within the **Resource** view.
 
-![Image:FindInTimeGraphs.png](images/FindInTimeGraphs.png)
+![Image:FindInTimeGraphs.png](Trace_Compass/News/images/FindInTimeGraphs.png)
 
 ### Horizontal scrolling using Shift+MouseWheel
 
@@ -169,14 +169,14 @@ different ways.
 The **System Call Latency** table lists all latencies occurred per
 system call type occurred within the currently open trace.
 
-![Image:SysCallLatencyAnalysis.png](images/SysCallLatencyAnalysis.png)
+![Image:SysCallLatencyAnalysis.png](Trace_Compass/News/images/SysCallLatencyAnalysis.png)
 
 ### System call latency scatter graph
 
 The **System Call Latency vs Time** view visualizes system call
 latencies in the Linux Kernel over time.
 
-![Image:SyscallLatencyScatterChart.png](images/SyscallLatencyScatterChart.png)
+![Image:SyscallLatencyScatterChart.png](Trace_Compass/News/images/SyscallLatencyScatterChart.png)
 
 ### System call latency statistics
 
@@ -184,7 +184,7 @@ The **System Call Latency Statistics** view shows statistics about
 system call latencies. I lists the minimum, maximum and average latency
 as well as the standard deviation for a given system call type.
 
-![Image:SystemCallStatistics.png](images/SystemCallStatistics.png)
+![Image:SystemCallStatistics.png](Trace_Compass/News/images/SystemCallStatistics.png)
 
 ### System call latency density
 
@@ -193,7 +193,7 @@ for the current selected time window of the traces. Right-click with the
 mouse will open a context sensitive menu with 2 menu items for
 navigation to the minimum or maximum duration.
 
-![Image:SystemCallDensity.png](images/SystemCallDensity.png)
+![Image:SystemCallDensity.png](Trace_Compass/News/images/SystemCallDensity.png)
 
 ## Critical flow view
 
@@ -202,7 +202,7 @@ chains for a given process. Process priority information is part of the
 state tooltip. This makes it possible to detect if a higher priority
 process was block by a lower priority process.
 
-![Image:CriticalPathView.png](images/CriticalPathView.png)
+![Image:CriticalPathView.png](Trace_Compass/News/images/CriticalPathView.png)
 
 ## Virtual CPU view
 
@@ -219,7 +219,7 @@ the tracer. For QEMU/KVM special LTTng kernel modules exist which need
 to be installed on the traced system. For more information, please
 follow the instructions in the Trace Compass user guide.
 
-![Image:VirtualCPUView.png](images/VirtualCPUView.png)
+![Image:VirtualCPUView.png](Trace_Compass/News/images/VirtualCPUView.png)
 
 ## Bookmarks and custom markers
 
@@ -232,14 +232,14 @@ the newly added marker axis on the bottom of the time graph views. It is
 possible to minimize the marker axis as well as to hide marker
 categories.
 
-![Image:UserDefinedMarkers.png](images/UserDefinedMarkers.png)
+![Image:UserDefinedMarkers.png](Trace_Compass/News/images/UserDefinedMarkers.png)
 
 ### Lost event markers in time graph views
 
 Time graph views such as **Control Flow** or **Resources** view now
 highlight the durations where lost lost events occurred. .
 
-![Image:LostEventMarkers.png](images/LostEventMarkers.png)
+![Image:LostEventMarkers.png](Trace_Compass/News/images/LostEventMarkers.png)
 
 ### Navigation for trace markers in time graph Views
 
@@ -248,7 +248,7 @@ graph views as well as it's possible to configure which marker type to
 include for the navigation. It is also possible to hide markers of a
 given type from the view menu.
 
-![Image:NavigationOfMarkers.png](images/NavigationOfMarkers.png)
+![Image:NavigationOfMarkers.png](Trace_Compass/News/images/NavigationOfMarkers.png)
 
 ### API for trace specific markers
 
@@ -263,14 +263,14 @@ graph views.
 The **Resources** view now displays the soft IRQ names together with the
 Soft IRQ numbers.
 
-![Image:ResourcesViewSoftIRQNames.png](images/ResourcesViewSoftIRQNames.png)
+![Image:ResourcesViewSoftIRQNames.png](Trace_Compass/News/images/ResourcesViewSoftIRQNames.png)
 
 ### Execution context and state aggregation
 
 The **Resources** view now shows the execution contexts and adds the CPU
 states under the IRQ and SoftIRQ entries.
 
-![Image:RVExecutionContext.png](images/RVExecutionContext.png)
+![Image:RVExecutionContext.png](Trace_Compass/News/images/RVExecutionContext.png)
 
 ### Following a single CPU across views
 
@@ -278,7 +278,7 @@ It is now possible to follow a single CPU from the **Resources** view
 using the context-sensitive menu. The CPU Usage view is the first view
 that uses this information to filter the CPU Usage per CPU.
 
-![Image:FilteredCPUUsageView.png](images/FilteredCPUUsageView.png)
+![Image:FilteredCPUUsageView.png](Trace_Compass/News/images/FilteredCPUUsageView.png)
 
 ## Control Flow view Improvements
 
@@ -292,7 +292,7 @@ and column will be preserved when switching between open traces. Note
 that when opening an experiment the processes will be sorted within each
 trace.
 
-![Image:ControlFlowViewSorting.png](images/ControlFlowViewSorting.png)
+![Image:ControlFlowViewSorting.png](Trace_Compass/News/images/ControlFlowViewSorting.png)
 
 ### Following single thread across views
 
@@ -301,12 +301,12 @@ view using the context-sensitive menu. The **Critical Path** view is the
 first view that uses this information to trigger its analysis for the
 selected thread.
 
-![Image:CFVFollowThread.png](images/CFVFollowThread.png)
+![Image:CFVFollowThread.png](Trace_Compass/News/images/CFVFollowThread.png)
 
 ### Grouping threads under a trace parent
 
 The threads are no grouped under a trace tree node. The trace column has
-been removed. ![Image:CFV_GroupByTrace.png](images/CFV_GroupByTrace.png)
+been removed. ![Image:CFV_GroupByTrace.png](Trace_Compass/News/images/CFV_GroupByTrace.png)
 
 ### Selecting flat or hierarchical thread presentation
 
@@ -315,7 +315,7 @@ presentation per trace. For hierarchical presentation the threads are
 grouped under the parent thread. For the flat presentation no grouping
 is done.
 
-![Image:CFV_FlatHierarchical.png](images/CFV_FlatHierarchical.png)
+![Image:CFV_FlatHierarchical.png](Trace_Compass/News/images/CFV_FlatHierarchical.png)
 
 ## Support of vertical zooming in time graph views
 
@@ -333,7 +333,7 @@ It is now possible to visualize the CPU usage per CPU in the view. The
 filtering can be triggered by using the **Follow CPU** menu item of
 context sensitive menu of the **Resources view**.
 
-![Image:FollowCPUAction.png](images/FollowCPUAction.png)
+![Image:FollowCPUAction.png](Trace_Compass/News/images/FollowCPUAction.png)
 
 ## Kernel memory usage analysis
 
@@ -341,7 +341,7 @@ The Linux Kernel memory analysis and view have been added using LTTng
 Kernel traces. The **Kernel Memory Usage** view displays the relative
 Kernel memory usage over time.
 
-![Image:KernelMemoryUsage.png](images/KernelMemoryUsage.png)
+![Image:KernelMemoryUsage.png](Trace_Compass/News/images/KernelMemoryUsage.png)
 
 ## Linux Input/Output analysis and views
 
@@ -353,35 +353,35 @@ Kernel traces.
 The **I/O Activity** view shows the disk I/O activity (throughput) over
 time.
 
-![Image:io-view.png](images/io-view.png)
+![Image:io-view.png](Trace_Compass/News/images/io-view.png)
 
 ## Manage XML analysis files
 
 A #dialog box has been added to manage XML analyses. This allows users to
 import, export and delete XML analysis files.
 
-![Image:ManageXMLAnalysis.png](images/ManageXMLAnalysis.png)
+![Image:ManageXMLAnalysis.png](Trace_Compass/News/images/ManageXMLAnalysis.png)
 
 ## Display of analysis properties
 
 The **Properties** view now displays analysis properties when selecting
 an analysis entry in the Project explorer.
 
-![Image:AnalysisProperties.png](images/AnalysisProperties.png)
+![Image:AnalysisProperties.png](Trace_Compass/News/images/AnalysisProperties.png)
 
 ## Importing traces as experiment
 
 It is now possible to import traces and create an experiment with all
 imported traces using the Standard Import wizard.
 
-![Image:ImportAsExperiment.png](images/ImportAsExperiment.png
+![Image:ImportAsExperiment.png](Trace_Compass/News/images/ImportAsExperiment.png
 "Image:ImportAsExperiment.png")
 
 ## Importing LTTng traces as experiment from the Control view
 
 It is now possible to import traces and create an experiment with all
 imported traces from the LTTng Control view.
-![Image:LTTng2ImportExperimentDialog.png](images/LTTng2ImportExperimentDialog.png
+![Image:LTTng2ImportExperimentDialog.png](Trace_Compass/News/images/LTTng2ImportExperimentDialog.png
 "Image:LTTng2ImportExperimentDialog.png")
 
 ## Events Table filtering UI improvement
@@ -391,7 +391,7 @@ It is now possible to create a filter from the search string using the
 for all active filters. Multiple cumulative filters can be added at the
 same time.
 
-![Image:TraceEditor-NewFilterUI.png](images/TraceEditor-NewFilterUI.png)
+![Image:TraceEditor-NewFilterUI.png](Trace_Compass/News/images/TraceEditor-NewFilterUI.png)
 
 ## Add support for unit of seconds in TmfTimestampFormat
 
@@ -433,7 +433,7 @@ import many log files.
 
 Pie Charts have been added to the Statistics view.
 
-![Image:StatisticsWithPieCharts.png](images/StatisticsWithPieCharts.png)
+![Image:StatisticsWithPieCharts.png](Trace_Compass/News/images/StatisticsWithPieCharts.png)
 
 ## Support for LTTng 2.8+ Debug Info
 
@@ -442,7 +442,7 @@ to link every event to its source code location, provided that the *ip*
 and *vpid* contexts are present, and that the original binaries with
 debug information are available.
 
-![Image:Trace-with-debug-info.png](images/Trace-with-debug-info.png) *A trace event originating from a
+![Image:Trace-with-debug-info.png](Trace_Compass/News/images/Trace-with-debug-info.png) *A trace event originating from a
 shared library*
 
 Only the **Binary Location** information is shown if the binaries are

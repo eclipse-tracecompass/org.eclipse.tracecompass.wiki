@@ -9,7 +9,7 @@ selection range in the trace. This is applicable to the Latency
 statistics view created by the data-driven pattern analysis or in Java
 like the System Call analysis.
 
-![Image:LocalStats.png](images/LocalStats.png)
+![Image:LocalStats.png](Trace_Compass/News/images/LocalStats.png)
 
 ## Custom parser extra fields
 
@@ -17,8 +17,8 @@ The custom parser text and XML wizard now allows the user to define
 per-event extra fields whose field name are dynamically extracted from
 the trace event data.
 
-![Image:CustomExtraFields1.png](images/CustomExtraFields1.png)
-![Image:CustomExtraFields2.png](images/CustomExtraFields2.png)
+![Image:CustomExtraFields1.png](Trace_Compass/News/images/CustomExtraFields1.png)
+![Image:CustomExtraFields2.png](Trace_Compass/News/images/CustomExtraFields2.png)
 
 ## Trace import
 
@@ -32,7 +32,7 @@ The segment store internal data structure now supports lazy loading to
 improve its efficiency. The table data and statistics can be exported to
 TSV format.
 
-![Image:ExportLatencyStats.png](images/ExportLatencyStats.png)
+![Image:ExportLatencyStats.png](Trace_Compass/News/images/ExportLatencyStats.png)
 
 ## Flame Graph view
 
@@ -43,7 +43,7 @@ graph event.
 
 functionalities.
 
-![Image:icons.png](images/icons.png)
+![Image:icons.png](Trace_Compass/News/images/icons.png)
 
 ## Bugs fixed in the 2.2.0 release
 

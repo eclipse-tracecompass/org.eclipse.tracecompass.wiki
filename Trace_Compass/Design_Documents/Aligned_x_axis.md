@@ -28,7 +28,7 @@ First we had a quick look at other products that use this approach, including:
 
 ### Proposal 1: Synched-Sash Views
 
-![Image:X-axis-alignment-synched-sash.png](images/X-axis-alignment-synched-sash.png)
+![Image:X-axis-alignment-synched-sash.png](Trace_Compass/Design_Documents/images/X-axis-alignment-synched-sash.png)
 
 - Synchronize the vertical sash of all “time enabled” views
 - Pros:
@@ -40,7 +40,7 @@ First we had a quick look at other products that use this approach, including:
 
 ### Proposal 2: Views with only one axis
 
-![Image:X-axis-alignment-synched-sash-one-axis.png](images/X-axis-alignment-synched-sash-one-axis.png)
+![Image:X-axis-alignment-synched-sash-one-axis.png](Trace_Compass/Design_Documents/images/X-axis-alignment-synched-sash-one-axis.png)
 
 - Only the the time axis from the top-most view is kept
 - Pros:
@@ -52,7 +52,7 @@ First we had a quick look at other products that use this approach, including:
 
 ## Proposal 3: Compressed
 
-![Image:X-axis-alignment-full-histogram-axis-bottom.png](images/X-axis-alignment-full-histogram-axis-bottom.png)
+![Image:X-axis-alignment-full-histogram-axis-bottom.png](Trace_Compass/Design_Documents/images/X-axis-alignment-full-histogram-axis-bottom.png)
 
 - Axis-aligned widgets are all under the same view: '''Timeline'''. (This would be very similar to ARM DS-5)
 - A lot of vertical space is saved by removing the view tabs and the toolbar icons
@@ -64,7 +64,7 @@ First we had a quick look at other products that use this approach, including:
 - Problem 2: widgets names (Tabs): In the mockup, the names are displayed vertically to save space, but this might not be clear enough
 - Problem 3: Customizing the content of the Timeline view:
   - Solution 1: The “Analysis” view could provide the outputs compatible with the trace, similiar to the outline view. When an output is opened (double-clicked), either the output is opened in the Timeline view or it is opened in its own view when appropriate. There is a mockup on Bugzilla made by Ludovic:
-![Image:Analysis view.png](images/Analysis_view.png)
+![Image:Analysis view.png](Trace_Compass/Design_Documents/images/Analysis_view.png)
   - Solution 2: Have an additional button (toolbar?) in the Timeline view that would bring up the selection of possible choices in a dialog
 
 - We suggest that the list and arrangement of the widgets in the Timeline view could be remembered, possibly per trace type.

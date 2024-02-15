@@ -9,19 +9,19 @@ regular expression in the text box. The filter is applied and the view
 is updated as the user types the text. All time events matching the
 filter will be highlighted and non-matching items will be dimmed.
 
-![<File:FilterDialog.png>](images/FilterDialog.png)
+![<File:FilterDialog.png>](Trace_Compass/News/images/FilterDialog.png)
 
 Pressing enter will save the filter string and the time events that are
 not matching will be filtered-out and won't be drawn. Multiple saved
 filters are possible and highlighting can be applied on top that.
 
-![<File:SavedFilter.png>](images/SavedFilter.png)
+![<File:SavedFilter.png>](Trace_Compass/News/images/SavedFilter.png)
 
 ## Resources View Enhancements
 
 Resource view is now the default view of the Kernel
 
-![<File:newrv.png>](images/Newrv.png)
+![<File:newrv.png>](Trace_Compass/News/images/Newrv.png)
 
 ### Resources view shows active threads
 
@@ -38,7 +38,7 @@ Trim CTF traces to a specific time range. The time range selection must
 be done before selecting **Export Time Selection as New Trace** in the
 trace's context menu in the Project Explorer view.
 
-![<File:rv-trace-trim.png>](images/Rv-trace-trim.png)
+![<File:rv-trace-trim.png>](Trace_Compass/News/images/Rv-trace-trim.png)
 
 ## Enabling and disabling XML analysis files
 
@@ -48,7 +48,7 @@ select **Window \> Preferences** from the main menu bar, then click on
 **XML Analyses** under the **Tracing** section. The preference page can
 also be opened using the Project Explorer.
 
-![<File:ManageXMLAnalysis_enable.png>](images/ManageXMLAnalysis_enable.png)
+![<File:ManageXMLAnalysis_enable.png>](Trace_Compass/News/images/ManageXMLAnalysis_enable.png)
 
 To enable a file and its analyses, check the box to the left of the
 file, then press **Apply** or **Apply and close** to save the changes.
@@ -66,7 +66,7 @@ the column's context menu. Selecting **Reset All** will turn AutoFit
 back on for all columns, fitting them to the currently visible text, as
 well as restoring the default column order and visibility.
 
-![<File:AutoFit.png>](images/AutoFit.png)
+![<File:AutoFit.png>](Trace_Compass/News/images/AutoFit.png)
 
 ## Bugs fixed in the 4.0.0 release
 

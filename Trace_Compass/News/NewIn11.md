@@ -8,7 +8,7 @@ The table columns can be hidden or restored by right-clicking on any
 column header and clicking on an item in the context menu to toggle its
 state. Clicking Show All will restore all table columns.
 
-![Image:TraceCompassHideColumns.png](images/TraceCompassHideColumns.png)
+![Image:TraceCompassHideColumns.png](Trace_Compass/News/images/TraceCompassHideColumns.png)
 
 Refer to chapter
 [Customization](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Customization)
@@ -23,7 +23,7 @@ header names. For every event in the table selection, the column text
 will be copied to the clipboard. The column text will be tab-separated.
 Hidden columns will not be included in the clipboard contents.
 
-![Image:TraceCompassCopyToClipboard.png](images/TraceCompassCopyToClipboard.png)
+![Image:TraceCompassCopyToClipboard.png](Trace_Compass/News/images/TraceCompassCopyToClipboard.png)
 
 [Copy to
 Clipboard](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/Trace-Compass-Main-Features.html#Copy_to_Clipboard)
@@ -45,7 +45,7 @@ LTTng Kernel and Userspace extensions as well as in the Histogram view.
 The Histogram view now better highlights the durations where lost lost
 events occurred.
 
-![Image:HistogramWithLostEvents.png](images/HistogramWithLostEvents.png)
+![Image:HistogramWithLostEvents.png](Trace_Compass/News/images/HistogramWithLostEvents.png)
 
 ## Framework improvements
 
