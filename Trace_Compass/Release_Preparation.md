@@ -76,7 +76,7 @@ Regards
 ```
 
 - Schedule a release review. From the release review page e.g.,
-    [reviewfor 2.0.0](https://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review), there should be a green link at the top that says "Schedule a review". Once pressed the review will be available but to make it public an email must be sent to the EMO (emo at eclipse.org) like this:
+    [review for 2.0.0](https://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review), there should be a green link at the top that says "Schedule a review". Once pressed the review will be available but to make it public an email must be sent to the EMO (emo at eclipse.org) like this:
 
 ```text
 Title: Please schedule Trace Compass 2.0.0 Release Review
