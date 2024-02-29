@@ -115,7 +115,7 @@ Regards
       - Run "mvn org.eclipse.tycho:tycho-versions-plugin:update-pom". This will align the version in the pom.xml file to version of the corresponding MANIFEST.MF file (i.e. ctf.core.tests, ctf.parser, pcap.core.tests, alltests).
       - Run "releng/script/update_rcp_year.sh" to update the copyright year for the RCP. It will only update the year if needed.
   2. Test the milestone (release candidate) nightly build
-      - Download the last Eclipse SDK build from <https://download.eclipse.org/eclipse/downloads/> (for2019-06 release -\> take the targeted 2019-06 build for example)
+      - Download the last Eclipse SDK build from <https://download.eclipse.org/eclipse/downloads/> (for 2019-06 release -\> take the targeted 2019-06 build for example)
       - Go to <https://projects.eclipse.org/projects/tools.tracecompass/downloads> and find the nightly build update site URL
       - Use the nightly update site to install Trace Compass in Eclipse
       - Install update site for dependencies if missing/needed
