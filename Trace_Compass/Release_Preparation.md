@@ -40,8 +40,8 @@
 - About 2 months before the release, probably around but before M2,
     make sure the corresponding release record is properly completed and
     ready for review.
-- Prepare the New\&Noteworthy page, e.g. [NewIn20](News/NewIn20.md)
-  - Make sure the page is listed in [NewInTraceCompass](New_In_Trace_Compass.md)
+- Prepare the New\&Noteworthy page, e.g. [NewIn20](NewIn20)
+  - Make sure the page is listed in [NewInTraceCompass](New_In_Trace_Compass)
     - If this is a service release, you can add a section on the page
         of the major version, see for example:
         [NewIn201](News/NewIn20#bugs-fixed-in-the-201-release)
@@ -141,7 +141,7 @@ Regards
           - It will enable automatic updates for the RCP in plugin_customization.ini
       - Update and enable <https://ci.eclipse.org/tracecompass/job/tracecompass-stable-release-nightly-new/> job to build on new stable branch. Update the destination paths in the Maven build step's Advanced properties.
       - Execute manual test cases for the release (see [Test Reports](Test_Reports)) and fix bugs found. This should be a team effort.
-      - Create the New\&Notheworthy page and add a link to it in [NewInTraceCompass](New_In_Trace_Compass.md)
+      - Create the New\&Notheworthy page and add a link to it in [NewInTraceCompass](New_In_Trace_Compass)
   7. **Additional steps for RC1 (building compatible incubator updatesite)**
       - Run skeleton/scripts/update_version.sh with new incubator minor version
       - Run skeleton/scripts/check_plugins_changes.sh with baseline stable branch name (note: do not upgrade skeleton template plug-ins version, leave 0.1.0)
