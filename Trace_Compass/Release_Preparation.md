@@ -71,7 +71,7 @@ The project's IP Log has been submitted and is awaiting approval. The
 
 Regards
 
-[1] <https://wiki.eclipse.org/Trace_Compass/News/NewIn20>
+[1] <https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki/NewIn20>
 [2] <http://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review>
 ```
 
@@ -206,7 +206,7 @@ Title: Trace Compass 2.0.0 is released
   Regards
 
   [1] <https://projects.eclipse.org/projects/tools.tracecompass/downloads>
-  [2] <https://wiki.eclipse.org/Trace_Compass/News/NewIn20>
+  [2] <https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki/NewIn20>
 ```
 
 - Update Marketplace entry [2](https://marketplace.eclipse.org/content/trace-compass)
