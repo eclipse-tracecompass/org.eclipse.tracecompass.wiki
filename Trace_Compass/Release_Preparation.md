@@ -44,7 +44,7 @@
   - Make sure the page is listed in [NewInTraceCompass](New_In_Trace_Compass)
     - If this is a service release, you can add a section on the page
         of the major version, see for example:
-        [NewIn201](News/NewIn20#bugs-fixed-in-the-201-release)
+        [NewIn201](NewIn20#bugs-fixed-in-the-201-release)
 - Deal with IP. Now that we only accept contribution through Gerrit,
     there really shouldn't be much to do.
     1. Generate the IPLog. Go to the [project
