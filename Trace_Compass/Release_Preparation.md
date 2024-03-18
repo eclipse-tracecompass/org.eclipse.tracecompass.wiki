@@ -170,22 +170,21 @@ Regards
 ## Finalizing release on release day
 
 - Update stable branch with latest e4.x and eStaging targets to use the various projects' release repositories
-  - Add new Trace Compass baseline in stable branch
-    1. Create new Trace Compass baseline by incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh into a new file that uses the release repository locations.
-    2. Update the TraceCompass.setup file for Oomph, update the name="tracecompass-baseline-NEW_RELEASED_VERSION". Example: name="tracecompass-baseline-2.3.0"
-    3. Fix invalid @since tags if necessary
-  - Create release update sites
-    - Do steps 2 to 5 of **Preparing milestone/release candidate builds** with the right parameters
-  - Update the Trace Compass download page at [1](https://projects.eclipse.org/projects/tools.tracecompass/downloads).
-  - Update the nightly stable build
-    - Disable the [tracecompass-stable-release-nightly-new](https://ci.eclipse.org/tracecompass/job/tracecompass-stable-release-nightly-new) job on CI.
-      - Update the trigger job [tracecompass-stable-nightly-base](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-stable-nightly-base/) on CI to build stable branch (e.g. stable-6.2). This trigger job is scheduled every night to check if there are changes in the repository. It will trigger tracecompass-stable-nightly, if there are changes.
-    - Update the job [tracecompass-stable-nightly](https://ci.eclipse.org/tracecompass/view/Main/job/tracecompass-stable-nightly/) on CI to build stable branch (e.g. stable-6.2) . For that update the job parameters GERRIT_REFSPEC and GERRIT_BRANCH_NAME.
-  - In Eclipse, tag commit with release tag, e.g. v2.0.0 and push to the main repository
-  - Upload test report to the Trace Compass wiki by cloning the [Trace Compass wiki git repository](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki) and update see [Test Reports](Test_Reports) page. 
+- Create release update sites
+  - Do steps 2 to 5 of **Preparing milestone/release candidate builds** with the right parameters
+- Update the Trace Compass download page at [1](https://projects.eclipse.org/projects/tools.tracecompass/downloads).
+- Update the nightly stable build
+  - Disable the [tracecompass-stable-release-nightly-new](https://ci.eclipse.org/tracecompass/job/tracecompass-stable-release-nightly-new) job on CI.
+    - Update the trigger job [tracecompass-stable-nightly-base](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-stable-nightly-base/) on CI to build stable branch (e.g. stable-6.2). This trigger job is scheduled every night to check if there are changes in the repository. It will trigger tracecompass-stable-nightly, if there are changes.
+  - Update the job [tracecompass-stable-nightly](https://ci.eclipse.org/tracecompass/view/Main/job/tracecompass-stable-nightly/) on CI to build stable branch (e.g. stable-6.2) . For that update the job parameters GERRIT_REFSPEC and GERRIT_BRANCH_NAME.
+- In Eclipse, tag commit with release tag, e.g. v2.0.0 and push to the main repository
+- Add new Trace Compass baseline in stable branch
+  1. Create new Trace Compass baseline by incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh into a new file that uses the release repository locations.
+  2. Update the TraceCompass.setup file for Oomph, update the name="tracecompass-baseline-NEW_RELEASED_VERSION". Example: name="tracecompass-baseline-2.3.0"
+  3. Fix invalid @since tags if necessary
+- Upload test report to the Trace Compass wiki by cloning the [Trace Compass wiki git repository](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki) and update see [Test Reports](Test_Reports) page. 
   Note: use SSH for pushing directly to the git.
-  - Send email to Trace Compass developer mailing list to announce
-    release.
+- Send email to Trace Compass developer mailing list to announce release.
 
 ```text
 Title: Trace Compass 2.0.0 is released
