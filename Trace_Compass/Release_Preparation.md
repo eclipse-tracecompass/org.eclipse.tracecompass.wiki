@@ -175,7 +175,7 @@ Regards
 - Update the Trace Compass download page at [1](https://projects.eclipse.org/projects/tools.tracecompass/downloads).
 - Update the nightly stable build
   - Disable the [tracecompass-stable-release-nightly-new](https://ci.eclipse.org/tracecompass/job/tracecompass-stable-release-nightly-new) job on CI.
-    - Update the trigger job [tracecompass-stable-nightly-base](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-stable-nightly-base/) on CI to build stable branch (e.g. stable-6.2). This trigger job is scheduled every night to check if there are changes in the repository. It will trigger tracecompass-stable-nightly, if there are changes.
+  - Update the trigger job [tracecompass-stable-nightly-base](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-stable-nightly-base/) on CI to build stable branch (e.g. stable-6.2). This trigger job is scheduled every night to check if there are changes in the repository. It will trigger tracecompass-stable-nightly, if there are changes.
   - Update the job [tracecompass-stable-nightly](https://ci.eclipse.org/tracecompass/view/Main/job/tracecompass-stable-nightly/) on CI to build stable branch (e.g. stable-6.2) . For that update the job parameters GERRIT_REFSPEC and GERRIT_BRANCH_NAME.
 - In Eclipse, tag commit with release tag, e.g. v2.0.0 and push to the main repository
 - Add new Trace Compass baseline in stable branch
