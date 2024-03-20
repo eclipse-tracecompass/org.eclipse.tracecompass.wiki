@@ -2,7 +2,7 @@
 
 ## Trace Compass 9.x
 
-- [Trace Compass 9.3.0 (2024-03 - ongoing)](NewIn93)
+- [Trace Compass 9.3.0 (2024-03)](NewIn93)
 - [Trace Compass 9.2.0 (2023-12)](NewIn92)
 - [Trace Compass 9.1.0 (2023-09)](NewIn91)
 - [Trace Compass 9.0.0 (2023-06)](NewIn90)
