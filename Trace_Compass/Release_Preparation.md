@@ -217,7 +217,6 @@ Title: Trace Compass 2.0.0 is released
 - Update Marketplace entry [2](https://marketplace.eclipse.org/content/trace-compass)
 - Update Trace Compass web-page using git repository: <ssh://user_id@git.eclipse.org:29418/www.eclipse.org/tracecompass.git>
 - Update simultaneous release aggregator file (tracecompass.aggrcon) to the Trace Compass release URL
-- From Eclipse Portal [3](http://portal.eclipse.org), update Bugzilla in the Committer Tools to add the released version as a "version" and the next version as a "milestone".
 - Once [tracecompass-master-nightly](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-master-nightly/) job has run with latest target, update tracecompass-incubator-master target
 
 ## Update Trace Compass on new Year
