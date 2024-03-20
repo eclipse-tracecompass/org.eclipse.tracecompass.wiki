@@ -178,10 +178,15 @@ Regards
   - Update the trigger job [tracecompass-stable-nightly-base](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-stable-nightly-base/) on CI to build stable branch (e.g. stable-6.2). This trigger job is scheduled every night to check if there are changes in the repository. It will trigger tracecompass-stable-nightly, if there are changes.
   - Update the job [tracecompass-stable-nightly](https://ci.eclipse.org/tracecompass/view/Main/job/tracecompass-stable-nightly/) on CI to build stable branch (e.g. stable-6.2) . For that update the job parameters GERRIT_REFSPEC and GERRIT_BRANCH_NAME.
 - In Eclipse, tag commit with release tag, e.g. v2.0.0 and push to the main repository
-- Add new Trace Compass baseline in stable branch
-  1. Create new Trace Compass baseline by incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh into a new file that uses the release repository locations.
-  2. Update the TraceCompass.setup file for Oomph, update the name="tracecompass-baseline-NEW_RELEASED_VERSION". Example: name="tracecompass-baseline-2.3.0"
-  3. Fix invalid @since tags if necessary
+- Cherry-pick the latest e4.x and eStaging targets from stable branch to master branch
+- Update the Trace Compass baseline in master branch
+  1. Rename the tracecompass-baseline-x.y.x.target file to new released version
+  1. Update the Trace Compass baseline contents by setting new target name, incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh, and updating the repository locations to the new release URLs
+  2. Fix invalid @since tags if necessary
+  3. Remove any obsolete API filters
+- Update the TraceCompass.setup file for Oomph, by adding a new target platform version, and updating the Trace Compass baseline
+- Update master branch main pom.xml to build using the latest e4.x target
+- Cherry-pick the Trace Compass baseline and Oomph setup patches from master to stable branch
 - Upload test report to the Trace Compass wiki by cloning the [Trace Compass wiki git repository](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki) and update see [Test Reports](Test_Reports) page. 
   Note: use SSH for pushing directly to the git.
 - Send email to Trace Compass developer mailing list to announce release.
@@ -209,9 +214,6 @@ Title: Trace Compass 2.0.0 is released
 ```
 
 - Update Marketplace entry [2](https://marketplace.eclipse.org/content/trace-compass)
-- Cherry-pick the latest e4.x and eStaging targets, Trace Compass baseline and Oomph setup patches from stable branch to master
-  - Fix invalid @since tags if necessary. Remove any obsolete API filters.
-- Update master branch main pom.xml to build using the latest e4.x target
 - Update Trace Compass web-page using git repository: <ssh://user_id@git.eclipse.org:29418/www.eclipse.org/tracecompass.git>
 - Update simultaneous release aggregator file (tracecompass.aggrcon) to the Trace Compass release URL
 - From Eclipse Portal [3](http://portal.eclipse.org), update Bugzilla in the Committer Tools to add the released version as a "version" and the next version as a "milestone".
