@@ -180,10 +180,11 @@ Regards
 - In Eclipse, tag commit with release tag, e.g. v2.0.0 and push to the main repository
 - Cherry-pick the latest e4.x and eStaging targets from stable branch to master branch
 - Update the Trace Compass baseline in master branch
-  1. Rename the tracecompass-baseline-x.y.x.target file to new released version
-  1. Update the Trace Compass baseline contents by setting new target name, incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh, and updating the repository locations to the new release URLs
-  2. Fix invalid @since tags if necessary
-  3. Remove any obsolete API filters
+  1. Add a new tracecompass-baseline-x.y.x.target file with the new released version
+  2. Copy the Trace Compass baseline contents by setting the new target name, resetting the sequence number, incorporating the result of releng/scripts/generate_api_baseline_unit_ids.sh, and updating the repository locations to the new release URLs
+  3. Remove the previous release baseline target file
+  4. Fix invalid @since tags if necessary
+  5. Remove any obsolete API filters
 - Update the TraceCompass.setup file for Oomph, by adding a new target platform version, and updating the Trace Compass baseline
 - Update master branch main pom.xml to build using the latest e4.x target
 - Cherry-pick the Trace Compass baseline and Oomph setup patches from master to stable branch
