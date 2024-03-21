@@ -2,6 +2,8 @@
 
 ## Trace Compass 9.x
 
+- [Trace Compass 9.3.0](Trace_Compass/Test_Reports/media/9.3.0-TraceCompassTestCases.pdf)
+- [Trace Compass 9.2.0](Trace_Compass/Test_Reports/media/9.2.0-TraceCompassTestCases.pdf)
 - [Trace Compass 9.1.0](Trace_Compass/Test_Reports/media/9.1.0-TraceCompassTestCases.pdf)
 - [Trace Compass 9.0.0](Trace_Compass/Test_Reports/media/9.0.0-TraceCompassTestCases.pdf)
 
