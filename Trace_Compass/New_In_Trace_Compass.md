@@ -2,6 +2,7 @@
 
 ## Trace Compass 10.x
 
+- [Trace Compass 10.1.0 (2024-09)](NewIn10.1)
 - [Trace Compass 10.0.1 (2024-06)](NewIn10.0.1)
 - [Trace Compass 10.0.0 (2024-06)](NewIn10.0)
 
