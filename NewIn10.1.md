@@ -22,3 +22,8 @@
 - Change LttngUstTrace to validate as a CTFValidationStatus
 - timing.tests: Move SegmentStoreAnalysisTest to stubs directory
 - doc: improve development setup instructions
+
+## Issues fixed in the 10.1 release
+
+[Issues closed in Trace
+Compass 10.1.0](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/issues?q=is%3Aissue+is%3Aclosed+milestone%3A10.1.0)
