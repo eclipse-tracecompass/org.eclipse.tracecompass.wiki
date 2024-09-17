@@ -214,6 +214,7 @@ Title: Trace Compass 2.0.0 is released
   [2] <https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki/NewIn20>
 ```
 
+- Add a new milestone for next release (https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/milestones)
 - Update Marketplace entry [2](https://marketplace.eclipse.org/content/trace-compass)
 - Update Trace Compass web-page using git repository: <ssh://user_id@git.eclipse.org:29418/www.eclipse.org/tracecompass.git>
 - Update simultaneous release aggregator file (tracecompass.aggrcon) to the Trace Compass release URL
