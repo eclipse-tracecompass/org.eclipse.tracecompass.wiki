@@ -190,6 +190,12 @@ Regards
 - Cherry-pick the Trace Compass baseline and Oomph setup patches from master to stable branch
 - Upload test report to the Trace Compass wiki by cloning the [Trace Compass wiki git repository](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki) and update see [Test Reports](Test_Reports) page. 
   Note: use SSH for pushing directly to the git.
+- Add a new milestone for next release (https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/milestones)
+- Update Marketplace entry (https://marketplace.eclipse.org/content/trace-compass)
+- Update Trace Compass web-page using git repository: <ssh://user_id@git.eclipse.org:29418/www.eclipse.org/tracecompass.git>
+- Update simultaneous release aggregator file (tracecompass.aggrcon) to the Trace Compass release URL
+- Once [tracecompass-master-nightly](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-master-nightly/) job has run with latest target, update tracecompass-incubator-master target
+- Update configuration of [tracecompass-master-nightly-staging](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-master-nightly-staging/) job if necessary 
 - Send email to Trace Compass developer mailing list to announce release.
 
 ```text
@@ -213,12 +219,6 @@ Title: Trace Compass 2.0.0 is released
   [1] <https://projects.eclipse.org/projects/tools.tracecompass/downloads>
   [2] <https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki/NewIn20>
 ```
-
-- Add a new milestone for next release (https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/milestones)
-- Update Marketplace entry [2](https://marketplace.eclipse.org/content/trace-compass)
-- Update Trace Compass web-page using git repository: <ssh://user_id@git.eclipse.org:29418/www.eclipse.org/tracecompass.git>
-- Update simultaneous release aggregator file (tracecompass.aggrcon) to the Trace Compass release URL
-- Once [tracecompass-master-nightly](https://ci.eclipse.org/tracecompass/view/Trigger/job/tracecompass-master-nightly/) job has run with latest target, update tracecompass-incubator-master target
 
 ## Update Trace Compass on new Year
 
