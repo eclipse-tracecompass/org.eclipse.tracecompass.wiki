@@ -3,7 +3,7 @@
 ## Fixed
 
 - Fix SegmentStoreScatterDataProvider for empty segment store
-- Implement new query2D API in ThreadedHistoryTreeBackend\
+- Implement new query2D API in ThreadedHistoryTreeBackend
 - Do not reduce time range condition for root nodes
 - Failing test classes due to incorrect types.
 - tmf: Fix hash code of DataProviderDescriptor implementation
