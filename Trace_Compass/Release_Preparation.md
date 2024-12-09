@@ -72,7 +72,7 @@ The project's IP Log has been submitted and is awaiting approval. The
 Regards
 
 [1] <https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/wiki/NewIn20>
-[2] <http://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review>
+[2] <https://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review>
 ```
 
 - Schedule a release review. From the release review page e.g.,
@@ -87,7 +87,7 @@ could we please schedule a release review [1] for the next major rel
 
 Regards
 
-[1] <http://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review>
+[1] <https://projects.eclipse.org/projects/tools.tracecompass/releases/2.0.0/review>
 [2] <Add link to email on tools-pmc mailing list that request PMC approval>
 ```
 
@@ -206,9 +206,9 @@ Title: Trace Compass 2.0.0 is released
   The Trace Compass team is pleased to announce that the release 2.0.0 for Neon is now available
   from the project's download page [1]. Details are available on the New & Noteworthy page [2].
 
-  The Trace Compass p2 repository is up at `<http://download.eclipse.org/tracecompass/releases/2.0.0/repository/>
+  The Trace Compass p2 repository is up at `<https://download.eclipse.org/tracecompass/releases/2.0.0/repository/>
 
-  The Trace Compass standalone RCP is available from: `<http://download.eclipse.org/tracecompass/releases/2.0.0/rcp/>
+  The Trace Compass standalone RCP is available from: `<https://download.eclipse.org/tracecompass/releases/2.0.0/rcp/>
 
   The tag v2.0.0 maps to the commit 9319ce1f588bb814c4cb6da158542479faff087b
 
