@@ -1,6 +1,8 @@
 # Test Reports
 
 ## Trace Compass 10.x
+
+- [Trace Compass 10.3.0](Trace_Compass/Test_Reports/media/10.3.0-TraceCompassTestCases.pdf)
 - [Trace Compass 10.2.0](Trace_Compass/Test_Reports/media/10.2.0-TraceCompassTestCases.pdf)
 - [Trace Compass 10.1.0](Trace_Compass/Test_Reports/media/10.1.0-TraceCompassTestCases.pdf)
 - [Trace Compass 10.0.0](Trace_Compass/Test_Reports/media/10.0.0-TraceCompassTestCases.pdf)
