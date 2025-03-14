@@ -19,3 +19,8 @@
 ## Deprecated
 
 - common: Deprecate TraceCompassLogUtils and use trace-event-logger lib
+
+## Issues fixed in the 10.3 release
+
+[Issues closed in Trace
+Compass 10.3.0](https://github.com/eclipse-tracecompass/org.eclipse.tracecompass/issues?q=is%3Aissue+is%3Aclosed+milestone%3A10.3.0)
