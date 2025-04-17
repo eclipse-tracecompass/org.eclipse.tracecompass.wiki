@@ -22,11 +22,11 @@ This page aggregates all the wiki pages related to the [Trace Compass](https://g
 
 | Guide                              | Versions |
 | :--------------------------------- | :------: |
-| Trace Compass User Guide           | [Latest stable](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.doc.user/User-Guide.html) <br> [Nightly](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.user/User-Guide.html)|
-| RCP-specific instructions          |   [Latest stable](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.rcp.doc.user/User-Guide.html) <br> [Nightly](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.rcp.doc.user/User-Guide.html)   |
-| Trace Compass Developer Guide      |  [Latest stable](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.doc.dev/Developer-Guide.html) <br> [Nightly](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.doc.dev/Developer-Guide.html)   |
-| Pcap Support User Guide            |  [Latest stable](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.tmf.pcap.doc.user/User-Guide.html) <br> [Nightly](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.tmf.pcap.doc.user/User-Guide.html)   |
-| GDB Tracepoint Analysis User Guide | [Latest stable](http://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.gdbtrace.doc.user/User-Guide.html) <br>[Nightly](http://archive.eclipse.org/tracecompass/doc/org.eclipse.tracecompass.gdbtrace.doc.user/User-Guide.html) |
+| Trace Compass User Guide           | [Latest stable](https://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.doc.user/User-Guide.html) <br> [Nightly](https://archive.eclipse.org/tracecompass/doc/nightly/org.eclipse.tracecompass.doc.user/User-Guide.html)|
+| RCP-specific instructions          |   [Latest stable](https://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.rcp.doc.user/User-Guide.html) <br> [Nightly](https://archive.eclipse.org/tracecompass/doc/nightly/org.eclipse.tracecompass.rcp.doc.user/User-Guide.html)   |
+| Trace Compass Developer Guide      |  [Latest stable](https://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.doc.dev/Developer-Guide.html) <br> [Nightly](https://archive.eclipse.org/tracecompass/doc/nightly/org.eclipse.tracecompass.doc.dev/Developer-Guide.html)   |
+| Pcap Support User Guide            |  [Latest stable](https://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.tmf.pcap.doc.user/User-Guide.html) <br> [Nightly](https://archive.eclipse.org/tracecompass/doc/nightly/org.eclipse.tracecompass.tmf.pcap.doc.user/User-Guide.html)   |
+| GDB Tracepoint Analysis User Guide | [Latest stable](https://archive.eclipse.org/tracecompass/doc/stable/org.eclipse.tracecompass.gdbtrace.doc.user/User-Guide.html) <br>[Nightly](https://archive.eclipse.org/tracecompass/doc/nightly/org.eclipse.tracecompass.gdbtrace.doc.user/User-Guide.html) |
 
 ## Additional Trace Types
 
