@@ -25,7 +25,7 @@
 
 ## Removed
 
-- deprecated API in o.e.tc.ctf.core
+- Remove deprecated API in o.e.tc.ctf.core
 - Remove deprecated API in o.e.tc.tmf.ctf.core
 
 ## Deprecated
@@ -34,6 +34,7 @@
 - IDataProviderFactory.createProvider(ITmfTrace, String)
 - DataProviderManager.getExistingDataProvider(ITmfTrace,
 - DataProviderManager.getOrCreateDataProvider(ITmfTrace,
+- ITmfConfiguration create/update methods with parameter map
 
 ## Issues fixed in the 11.0 release
 
