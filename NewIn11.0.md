@@ -22,6 +22,8 @@
 - tmf: Exit loop only when match was found when removing data provider
 - Fix CLabel and Scale not respecting global themes in TimeGraphLegend
 - Use the current size in segment store
+- Implement XmlPatternAnalysis.clearPersistentData()
+- Delete supplementary files when deleting xml analysis config
 
 ## Removed
 
