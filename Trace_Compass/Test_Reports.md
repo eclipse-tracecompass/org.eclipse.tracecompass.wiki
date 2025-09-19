@@ -2,6 +2,7 @@
 
 ## Trace Compass 11.x
 
+- [Trace Compass 11.1.0](Trace_Compass/Test_Reports/media/11.1.0-TraceCompassTestCases.pdf)
 - [Trace Compass 11.0.0](Trace_Compass/Test_Reports/media/11.0.0-TraceCompassTestCases.pdf)
 
 ## Trace Compass 10.x
