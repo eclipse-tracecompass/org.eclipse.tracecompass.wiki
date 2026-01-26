@@ -17,7 +17,11 @@ meeting's page a few minutes before it starts.
 
 ## Agendas and minutes
 
-<iframe src="https://calendar.google.com/calendar/embed?src=dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ&amp;ctz=America/New_York" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+📅 **View calendar:**  
+https://calendar.google.com/calendar/u/0?cid=dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ
+
+🔔 **Subscribe (iCal):**  
+https://calendar.google.com/calendar/ical/dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ/public/basic.ics
 
 This section lists the tentative agenda of the upcoming meetings, as
 well as minutes of the past ones.
