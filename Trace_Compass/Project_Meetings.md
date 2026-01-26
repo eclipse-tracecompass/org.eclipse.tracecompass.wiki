@@ -1,28 +1,36 @@
 # Project Meetings
 
-The Trace Compass project holds bi-weekly online meetings to discuss the
+The Trace Compass project will hold monthly online meetings to discuss the
 current state of the project and ongoing work.
 
 These meetings target mainly committers and other people doing
-development work, however anyone who is interested in Trace Compass
-development is welcome to attend.
+development work, and users looking to solve hard targets, however anyone who
+is interested in Trace Compass development is welcome to attend.
 
 ## Schedule and location
 
-The meetings are planned to happen every two weeks, on Friday, at 11:00
-AM Eastern Time.
+The meetings are planned to happen every second Wednesday of the month, on Wednesdays, at 10:00 AM Eastern Time.
 
-We are using [Google Hangouts](https://hangouts.google.com/) to hold the
+We are using [Google Meet](https://meet.google.com/rsq-gzem-tkv) to hold the
 video meetings. The link to the conference will be posted on the
 meeting's page a few minutes before it starts.
 
 ## Agendas and minutes
+
+<iframe src="https://calendar.google.com/calendar/embed?src=dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ&amp;ctz=America/New_York" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
 This section lists the tentative agenda of the upcoming meetings, as
 well as minutes of the past ones.
 
 Feel free to edit these pages to add agenda items you would like to
 discuss in the upcoming meeting.
+
+
+- June 10th 2026 https://meet.google.com/rsq-gzem-tkv
+- May 13th 2026 https://meet.google.com/rsq-gzem-tkv
+- April 8th 2026 https://meet.google.com/rsq-gzem-tkv
+- March 11th 2026 https://meet.google.com/rsq-gzem-tkv
+- February 11th 2026 https://meet.google.com/rsq-gzem-tkv
 
 - [March 28th 2019 - TSP: Presentation and Demo](MoM-2019-03-28)
 - [February 24th 2017](MoM-2017-02-24)
