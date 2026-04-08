@@ -21,7 +21,7 @@ meeting's page a few minutes before it starts.
 https://calendar.google.com/calendar/u/0?cid=dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ
 
 🔔 **Subscribe (iCal):**  
-https://calendar.google.com/calendar/ical/dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ/public/basic.ics
+https://calendar.google.com/calendar/ical/dHJhY2Vjb21wYXNzQGdtYWlsLmNvbQ/public/basic.ics (use calendar link above- will fix)
 
 This section lists the tentative agenda of the upcoming meetings, as
 well as minutes of the past ones.
