@@ -35,7 +35,13 @@ discuss in the upcoming meeting.
 - April 8th 2026 https://meet.google.com/rsq-gzem-tkv
    - Trace compass as MCP https://github.com/eclipse-tmll/tmll/pull/16
    - CTF 2 support status. Still some issues.
-   - 
+   - Releng patch awaiting approval.
+   - Roadmap : Release and then CTF2 patch
+   - MCP merged into TMLL
+   - Arm interested in ETM traces
+   - Renessas and Arm interested in VsCode.
+   - Jonah PR: 
+   - Attendees: Jonah, Erica, Paul, Arnaud, Kaveh, Jonathan, Matthew
 
 - March 11th 2026 https://meet.google.com/rsq-gzem-tkv
 - February 11th 2026 https://meet.google.com/rsq-gzem-tkv
