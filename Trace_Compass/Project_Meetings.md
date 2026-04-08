@@ -33,9 +33,9 @@ discuss in the upcoming meeting.
 - June 10th 2026 https://meet.google.com/rsq-gzem-tkv
 - May 13th 2026 https://meet.google.com/rsq-gzem-tkv
 - April 8th 2026 https://meet.google.com/rsq-gzem-tkv
- - Trace compass as MCP https://github.com/eclipse-tmll/tmll/pull/16
- - CTF 2 support status. Still some issues.
- - 
+   - Trace compass as MCP https://github.com/eclipse-tmll/tmll/pull/16
+   - CTF 2 support status. Still some issues.
+   - 
 
 - March 11th 2026 https://meet.google.com/rsq-gzem-tkv
 - February 11th 2026 https://meet.google.com/rsq-gzem-tkv
