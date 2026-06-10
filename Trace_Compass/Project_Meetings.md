@@ -31,6 +31,13 @@ discuss in the upcoming meeting.
 
 
 - June 10th 2026 https://meet.google.com/rsq-gzem-tkv
+   - Attendees: Jonatan A, Matthew K,Jonah G, Arnaud F.
+   - Arm launched a new performance tool called performix. https://developer.arm.com/servers-and-cloud-computing/arm-performix
+   - Trace Compass MCP announcement. 
+     - Trace as resource
+     - plot individual fields
+   - Todo: fix enhanced cursor, XY in timeline. Nominate Arnaud post release.  
+
 - May 13th 2026 https://meet.google.com/rsq-gzem-tkv
 - April 8th 2026 https://meet.google.com/rsq-gzem-tkv
    - Trace compass as MCP https://github.com/eclipse-tmll/tmll/pull/16
