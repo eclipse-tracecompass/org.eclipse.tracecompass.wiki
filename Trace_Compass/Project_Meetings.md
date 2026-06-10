@@ -36,7 +36,8 @@ discuss in the upcoming meeting.
    - Trace Compass MCP announcement. 
      - Trace as resource
      - plot individual fields
-   - Todo: fix enhanced cursor, XY in timeline. Nominate Arnaud post release.  
+   - Todo: fix enhanced cursor, XY in timeline. Nominate Arnaud post release.
+   - demo'ed : https://www.youtube.com/watch?v=J8ksYjZOEFc
 
 - May 13th 2026 https://meet.google.com/rsq-gzem-tkv
 - April 8th 2026 https://meet.google.com/rsq-gzem-tkv
