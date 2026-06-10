@@ -1,5 +1,8 @@
 # What's new and noteworthy in
 
+## Trace Compass 12.x
+- Trace Compass 12.0.0 (2026-06)
+
 ## Trace Compass 11.x
 
 - [Trace Compass 11.3.0 (2026-03)](NewIn11.3)
