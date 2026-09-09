@@ -29,6 +29,20 @@ well as minutes of the past ones.
 Feel free to edit these pages to add agenda items you would like to
 discuss in the upcoming meeting.
 
+- September 9 2026: 
+   - Attendees: Arnaud, Erica, Matthew  
+- release
+- legends in xy
+- tooltips in timeline chart
+- Fourier transforms in xy
+- Perf Support
+- Lttng 2.16 release
+- SQLite DB trace Support
+- OTLP Trace Support
+- Agent Trace Support
+- Also Dash Licenses
+- TMLL support for MCP 2.0
+- Theia support for MCP apps
 
 - June 10th 2026 https://meet.google.com/rsq-gzem-tkv
    - Attendees: Jonatan A, Matthew K,Jonah G, Arnaud F.
