@@ -44,6 +44,8 @@ discuss in the upcoming meeting.
    - TMLL support for MCP 2.0
    - TMLL support for Timeline charts
    - Theia support for MCP apps
+   - Sonarqube demo
+   - Revmine
 
 - June 10th 2026 https://meet.google.com/rsq-gzem-tkv
    - Attendees: Jonatan A, Matthew K,Jonah G, Arnaud F.
