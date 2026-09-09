@@ -29,7 +29,7 @@ well as minutes of the past ones.
 Feel free to edit these pages to add agenda items you would like to
 discuss in the upcoming meeting.
 
-- September 9 2026: 
+- September 9 2026 https://meet.google.com/rsq-gzem-tkv 
    - Attendees: Arnaud, Erica, Matthew  
       - release
    - legends in xy
