@@ -9,6 +9,8 @@ is interested in Trace Compass development is welcome to attend.
 
 ## Schedule and location
 
+**Update:** The meetings are planned to happen every FIRST Wednesday of the month, on Wednesdays, at 11:00 AM Eastern Time.
+
 The meetings are planned to happen every second Wednesday of the month, on Wednesdays, at 10:00 AM Eastern Time.
 
 We are using [Google Meet](https://meet.google.com/rsq-gzem-tkv) to hold the
